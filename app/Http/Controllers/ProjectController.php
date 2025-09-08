@@ -10,8 +10,8 @@ class ProjectController extends Controller
     // Show a listing of projects
     public function index()
     {
-        $projects = Project::all();
-        return view('projects.index', compact('projects'));
+        $project = Project::all();
+        return view('projects.index',['projects'=>$project]);
     }
 
     // Show the form for creating a new project
@@ -37,14 +37,14 @@ class ProjectController extends Controller
     public function show($id)
     {
         $project = Project::findOrFail($id);
-        return view('projects.show', compact('project'));
+        return view('projects.show', ['projects'=>$project]);
     }
 
     // Show the form for editing the specified project
     public function edit($id)
     {
         $project = Project::findOrFail($id);
-        return view('projects.edit', compact('project'));
+        return view('projects.edit', ['projects'=>$project]);
     }
 
     // Update the specified project in storage

@@ -13,6 +13,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('roll_number');
             $table->string('class');
+            $table->foreignId('user_id');
             $table->timestamps();
         });
     }

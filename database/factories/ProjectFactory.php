@@ -18,7 +18,7 @@ class ProjectFactory extends Factory
     {
         return [
             'name' => fake()->name(),
-            'roll_number' => fake()->unique()->random(1,45),
+            'roll_number' => fake()->numberBetween(1,45),
             'class' => fake()->word(),
 
         ];
